@@ -1,56 +1,132 @@
-# Welcome to your Expo app 👋
+# 🚀 Base Expo React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Repositorio inicial listo para proyectos móviles con **Expo** y **React Native**, incluyendo las dependencias básicas para comenzar rápidamente.
 
-## Get started
+**Expo Versión:** 56.0.11
 
-1. Install dependencies
+## 📦 Instalación
+
+1. Instalar dependencias
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. Levantar app
 
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+## ▶️ Scripts disponibles
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- `npm start` → Inicia el servidor de desarrollo con Expo.
+- `npm run android` → Compila y abre la app en Android.
+- `npm run ios` → Compila y abre la app en iOS.
+- `npm run web` → Ejecuta la app en navegador.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🗂️ Arquitectura
 
-## Get a fresh project
+El proyecto se basa en una arquitectura de módulos, separado en capas:
 
-When you're ready, run:
+- `src/app/` → Son las secciones de la app
+- `src/core/` → Lógica de la app
+- `src/presentation/` → Son las themes personalizadas de la app (buttons, labels, etc)
 
-```bash
-npm run reset-project
-```
+Cada capa tiene su estructura, por ejemplo:
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- `presentation/constants/` → Constantes referidos a la plantilla
+- `presentation/components/` → Componentes personalizados Ej: (Buttons, Linkview, label, etc)
+- `presentation/hooks/` → Hooks referido a la plantilla Ej: (use-theme.ts, use-color-scheme.ts, etc)
 
-### Other setup steps
+## 📂 Estructura del proyecto
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+.
+├── App.js
+├── package.json
+├── README.md
+└── node_modules/
 
-## Learn more
+## 📝 Notas
 
-To learn more about developing your project with Expo, look at the following resources:
+- Este repositorio está pensado como base mínima para iniciar proyectos Expo React Native.
+- Se recomienda configurar un formateador (Prettier) y un linter (ESLint) para mantener la calidad del código.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🛠️ Dependencias principales
 
-## Join the community
+Este proyecto incluye las siguientes librerías base:
 
-Join our community of developers creating universal apps.
+- **expo** → Framework para desarrollo multiplataforma.
+- **react** → Librería principal de UI.
+- **react-native** → Core del entorno móvil.
+- **axios** → Cliente HTTP basado en promesas, utilizado para realizar peticiones a APIs de manera sencilla y eficiente.
+- **formik** → Librería para la gestión de formularios en React y React Native, que simplifica el manejo de estados, validaciones y envío de datos.
+- **nativewind** → Implementación de clases estilo Tailwind CSS para React Native, que permite escribir estilos declarativos y reutilizables de forma rápida.
+- **zustand** → Librería ligera para la gestión de estado global en React y React Native, con una API simple y sin boilerplate.
+- **@expo/vector-icons** → Conjunto de íconos listos para usar en proyectos Expo, basado en librerías populares como FontAwesome, MaterialIcons, Ionicons, entre otras.
+- **expo-secure-store** → API de Expo para almacenar datos de forma segura en el dispositivo, ideal para credenciales, tokens y otra información sensible.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+### Axios
+
+Cliente HTTP basado en promesas que facilita la comunicación con APIs REST y servicios externos. Permite realizar peticiones GET, POST, PUT y DELETE de manera sencilla, con soporte para interceptores y manejo de errores.
+
+Repositorio
+[https://github.com/axios/axios](https://github.com/axios/axios)
+
+---
+
+### Formik
+
+Librería ligera y muy popular para manejar formularios en React y React Native. Simplifica el estado de los inputs, las validaciones y el envío de datos, evitando tener que escribir lógica repetitiva.
+
+Repositorio
+[https://github.com/jaredpalmer/formik](https://github.com/jaredpalmer/formik)
+
+---
+
+### Nativewind
+
+Aplicar estilos en React Native usando clases similares a Tailwind CSS.
+
+🔗 Fuente oficial para instalación y configuración
+[https://www.nativewind.dev/v5/getting-started/installation](https://www.nativewind.dev/v5/getting-started/installation)
+
+---
+
+### Zustand
+
+Librería ligera para la gestión de estado global en aplicaciones React y React Native. Su API es simple, sin boilerplate, y permite crear stores con funciones puras, manteniendo el rendimiento y la escalabilidad.
+
+🔗 Fuente oficial
+[https://zustand.docs.pmnd.rs/learn/getting-started/introduction](https://zustand.docs.pmnd.rs/learn/getting-started/introduction)
+
+---
+
+### Expo Vector Icons
+
+Paquete oficial de Expo que proporciona acceso a una amplia colección de íconos populares para proyectos React Native. Incluye librerías como Ionicons, MaterialIcons, FontAwesome, Feather, entre otras, listas para usar sin configuración adicional.
+
+🔗 Fuente oficial
+[https://docs.expo.dev/guides/icons/](https://docs.expo.dev/guides/icons/)
+
+Repositorio
+[https://github.com/oblador/react-native-vector-icons](https://github.com/oblador/react-native-vector-icons)
+
+---
+
+### Secure Store
+
+Módulo oficial de Expo que permite guardar datos sensibles de manera segura en el dispositivo, utilizando almacenamiento cifrado provisto por el sistema operativo. Es ideal para credenciales, tokens de autenticación y cualquier información que no debería quedar expuesta.
+
+🔗 Fuente oficial
+[https://docs.expo.dev/versions/latest/sdk/securestore/](https://docs.expo.dev/versions/latest/sdk/securestore/)
+
+---
+
+## 👨‍💻 Autor
+
+- Carlos Ceballez
+- _Técnico Superior en Programación (UTN)_
+- [https://www.linkedin.com/in/carlos-ceballez/](https://www.linkedin.com/in/carlos-ceballez/)

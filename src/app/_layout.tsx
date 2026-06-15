@@ -1,6 +1,6 @@
+import "@/global.css";
 import { DarkTheme, DefaultTheme, ThemeProvider } from "expo-router";
 import { useColorScheme } from "react-native";
-import "./global.css";
 
 import { AnimatedSplashOverlay } from "@/presentation/theme/components/animated-icon";
 import { ThemedText } from "@/presentation/theme/components/themed-text";
